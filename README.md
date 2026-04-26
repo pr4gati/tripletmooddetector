@@ -1,4 +1,4 @@
-# Triplet Mood Detector
+# TripleT Mood Detector
 
 A browser-based interactive experience that uses real-time hand gesture and facial expression detection to animate the **Tung Tung Tung Sahur** character alongside your face.
 
@@ -53,3 +53,8 @@ python3 -m http.server
 ```
 
 Then open `http://localhost:3000` (or whatever port the server prints).
+
+## Public site
+
+Available at https://www.pragatimettu.com/triplet/ 
+
